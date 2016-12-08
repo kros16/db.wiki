@@ -1,5 +1,3 @@
-##Vagrant: Changing the apache user and group
-
 ###Open apache config file  
 ```
 nano /etc/apache2/apache2.conf
